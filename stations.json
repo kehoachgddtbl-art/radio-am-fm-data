@@ -1,0 +1,390 @@
+{
+ "version": 2,
+ "updated": "2026-12-17",
+ "note": "Danh sách đài của ứng dụng Radio AM/FM. Tăng 'version' mỗi khi sửa để ứng dụng tự nhận bản mới.",
+ "stations": [
+  {
+   "id": "vov1",
+   "name": "VOV1 – Thời sự",
+   "freq": "FM 100 · AM 675",
+   "band": "AM/FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "https://audio-lss.vov.vn/live/vov1.m3u8",
+    "https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vov2",
+   "name": "VOV2 – Văn hóa, Đời sống, Khoa giáo",
+   "freq": "FM 96.5",
+   "band": "FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "https://audio-lss.vov.vn/live/vov2.m3u8",
+    "https://str.vov.gov.vn/vovlive/vov2.sdp_aac/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vov3",
+   "name": "VOV3 – Âm nhạc, Thông tin, Giải trí",
+   "freq": "FM 102.7",
+   "band": "FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "https://audio-lss.vov.vn/live/vov3.m3u8",
+    "https://str.vov.gov.vn/vovlive/vov3.sdp_aac/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vov5",
+   "name": "VOV5 – Phát thanh đối ngoại",
+   "freq": "FM 105.5",
+   "band": "FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "https://audio-lss.vov.vn/live/vov5.m3u8",
+    "https://str.vov.gov.vn/vovlive/vov5.sdp_aac/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vovgt-hn",
+   "name": "VOV Giao thông Hà Nội",
+   "freq": "FM 91",
+   "band": "FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "https://audio-lss.vov.vn/live/giao_thong_ha_noi.m3u8",
+    "https://play.vovgiaothong.vn/live/gthn/playlist.m3u8",
+    "https://str.vov.gov.vn/vovlive/vovGTHN.sdp_aac/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vovgt-hcm",
+   "name": "VOV Giao thông TP.HCM",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/playlist.m3u8",
+    "http://media.kythuatvov.vn:1936/live/VOVGTHCM.sdp/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vov-mekong",
+   "name": "VOV Mekong FM",
+   "freq": "FM 90",
+   "band": "FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "https://stream.vovmedia.vn/vovmekong",
+    "http://media.kythuatvov.vn:1936/live/MEKONG.sdp/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vov89",
+   "name": "VOV Sonata FM89 (âm nhạc)",
+   "freq": "FM 89",
+   "band": "FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "http://media.kythuatvov.vn:1936/live/VOV89.sdp/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vov4-dbscl",
+   "name": "VOV4 – Đồng bằng sông Cửu Long",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "http://media.kythuatvov.vn:1936/live/VOV4_CT.sdp/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vov4-mt",
+   "name": "VOV4 – Miền Trung",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "http://media.kythuatvov.vn:1936/live/VOV4_MT.sdp/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vov4-tn",
+   "name": "VOV4 – Tây Nguyên",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "https://str.vov.gov.vn/vovlive/vov4.TayNguyen.sdp_aac/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "vov247",
+   "name": "VOV 24/7 (tiếng Anh)",
+   "freq": "",
+   "band": "WEB",
+   "group": "Đài Tiếng nói Việt Nam (VOV)",
+   "urls": [
+    "https://str.vov.gov.vn/vovlive/vov247vov5English.sdp_aac/playlist.m3u8",
+    "https://stream.vovmedia.vn/vov247"
+   ]
+  },
+  {
+   "id": "voh-am610",
+   "name": "VOH AM 610",
+   "freq": "AM 610",
+   "band": "AM",
+   "group": "Đài Tiếng nói Nhân dân TP.HCM (VOH)",
+   "urls": [
+    "https://strmx.voh.com.vn/radio/channel2/playlist.m3u8",
+    "https://strm.voh.com.vn/radio/channel2/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "voh-fm999",
+   "name": "VOH FM 99.9",
+   "freq": "FM 99.9",
+   "band": "FM",
+   "group": "Đài Tiếng nói Nhân dân TP.HCM (VOH)",
+   "urls": [
+    "https://strmx.voh.com.vn/radio/channel3/playlist.m3u8",
+    "https://strm.voh.com.vn/radio/channel3/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "voh-fm956",
+   "name": "VOH FM 95.6",
+   "freq": "FM 95.6",
+   "band": "FM",
+   "group": "Đài Tiếng nói Nhân dân TP.HCM (VOH)",
+   "urls": [
+    "https://strmx.voh.com.vn/radio/channel1/playlist.m3u8",
+    "https://strm.voh.com.vn/radio/channel1/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "voh-fm877",
+   "name": "VOH FM 87.7",
+   "freq": "FM 87.7",
+   "band": "FM",
+   "group": "Đài Tiếng nói Nhân dân TP.HCM (VOH)",
+   "urls": [
+    "https://strmx.voh.com.vn/radio/channel5/playlist.m3u8",
+    "https://strm.voh.com.vn/radio/channel5/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "tayninh",
+   "name": "Phát thanh Tây Ninh",
+   "freq": "FM 103.1",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://live-hq.evgcdn.net/live/2851dd3d9016ac74d84b0c4a7a659f76891/chunklist.m3u8"
+   ]
+  },
+  {
+   "id": "dongnai",
+   "name": "Đồng Nai",
+   "freq": "FM 97.5",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "http://118.107.85.5:1935/radio/dongnai_aac/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "cantho1",
+   "name": "Cần Thơ",
+   "freq": "FM 97.3",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://live.canthotv.vn/live/radio/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "cantho2",
+   "name": "Cần Thơ (kênh 2)",
+   "freq": "FM 89.6",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://live.canthotv.vn/live/radiocs2/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "dongthap",
+   "name": "Đồng Tháp",
+   "freq": "FM 98.4",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://618b88f69e53b.streamlock.net/THDTR/thdtradio/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "camau",
+   "name": "Cà Mau",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://tv.ctvcamau.vn/live/radio/radio.m3u8"
+   ]
+  },
+  {
+   "id": "lamdong",
+   "name": "Lâm Đồng",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://cloudstreamthdn.tek4tv.vn/audio/daknong_radio/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "daklak",
+   "name": "Đắk Lắk",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "gialai",
+   "name": "Gia Lai",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://tv.gialaitv.vn/radio.m3u8"
+   ]
+  },
+  {
+   "id": "danang",
+   "name": "Đà Nẵng",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://live.mediatech.vn/live/2858a998b1c7fbf4522accd5554588ceae3/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "quangngai",
+   "name": "Quảng Ngãi",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://live.mediatech.vn/live/2853bb18b89d074498c81d7a0deb32a3755/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "hue",
+   "name": "Huế",
+   "freq": "FM 93",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://live.huetv.com.vn/Radio-online/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "nghean",
+   "name": "Nghệ An",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://live.truyenhinhnghean.vn/hls/na1/index.m3u8"
+   ]
+  },
+  {
+   "id": "ninhbinh",
+   "name": "Ninh Bình",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://live.mediatech.vn/live/285391a08f01f83458793b293c5e9517265/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "phutho",
+   "name": "Phú Thọ",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://cdn.3ssoft.vn/live/phuthotv/phuthotv/index.m3u8"
+   ]
+  },
+  {
+   "id": "sonla",
+   "name": "Sơn La",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://cdn.sonlatv.vn/live/285bfb76d0d7a3c4615b853fe7a698e150c/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "haiphong",
+   "name": "Hải Phòng",
+   "freq": "",
+   "band": "FM",
+   "group": "Đài địa phương",
+   "urls": [
+    "https://cdn.thhp.vn/live/2853ef29ebf29c64155acb32d102dd69a4a/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "cherry-trutinh",
+   "name": "Cherry Radio – Nhạc trữ tình 24/7",
+   "freq": "",
+   "band": "WEB",
+   "group": "Âm nhạc & Quốc tế",
+   "urls": [
+    "https://a11.asurahosting.com:6750/radio.mp3"
+   ]
+  },
+  {
+   "id": "cailuong",
+   "name": "Cải lương Việt Nam",
+   "freq": "",
+   "band": "WEB",
+   "group": "Âm nhạc & Quốc tế",
+   "urls": [
+    "https://stream.zeno.fm/0trm6wrnga0uv.mp3"
+   ]
+  },
+  {
+   "id": "lofi-vn",
+   "name": "Lofi Radio Vietnam",
+   "freq": "",
+   "band": "WEB",
+   "group": "Âm nhạc & Quốc tế",
+   "urls": [
+    "https://stream.zeno.fm/hbf2d2dmh48uv.mp3"
+   ]
+  },
+  {
+   "id": "rfi-vn",
+   "name": "RFI Tiếng Việt",
+   "freq": "",
+   "band": "WEB",
+   "group": "Âm nhạc & Quốc tế",
+   "urls": [
+    "https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3"
+   ]
+  }
+ ]
+}
