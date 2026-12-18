@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "updated": "2026-12-18",
  "note": "Danh sách đài của ứng dụng Radio AM/FM. Tăng 'version' mỗi khi sửa để ứng dụng tự nhận bản mới.",
  "stations": [
@@ -88,6 +88,7 @@
    "band": "FM",
    "group": "Đài Tiếng nói Việt Nam (VOV)",
    "urls": [
+    "https://audio-lss.vov.vn/live/sonata.m3u8",
     "http://media.kythuatvov.vn:1936/live/VOV89.sdp/playlist.m3u8"
    ]
   },
@@ -139,6 +140,7 @@
    "band": "AM",
    "group": "Đài Tiếng nói Nhân dân TP.HCM (VOH)",
    "urls": [
+    "https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtQU02MTAuYWRtLnRtcy8iLCJleHAiOjE5MjQ5MjUyMjh9.dAa1es3LlAVnvQ-oLGNBqfEI0yz7fPrjEML_rJAklMQ-/htvc/VOH-AM610.adm.tms/playlist.m3u8",
     "https://strmx.voh.com.vn/radio/channel2/playlist.m3u8",
     "https://strm.voh.com.vn/radio/channel2/playlist.m3u8"
    ]
@@ -162,6 +164,7 @@
    "band": "FM",
    "group": "Đài Tiếng nói Nhân dân TP.HCM (VOH)",
    "urls": [
+    "https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk05NS42LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.isr2nlUkXOPGSxT-KT8FcZQFCcXn58RZrCyqoB3zDGg-/htvc/VOH-FM95.6.adm.tms/playlist.m3u8",
     "https://strmx.voh.com.vn/radio/channel1/playlist.m3u8",
     "https://strm.voh.com.vn/radio/channel1/playlist.m3u8"
    ]
@@ -173,6 +176,7 @@
    "band": "FM",
    "group": "Đài Tiếng nói Nhân dân TP.HCM (VOH)",
    "urls": [
+    "https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk04Ny43LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.uqGbd46T32wvTu5qrL2cOng9Vsf7ZHbSTE10PHpP2bE-/htvc/VOH-FM87.7.adm.tms/playlist.m3u8",
     "https://strmx.voh.com.vn/radio/channel5/playlist.m3u8",
     "https://strm.voh.com.vn/radio/channel5/playlist.m3u8"
    ]
