@@ -1,6 +1,6 @@
 {
- "version": 2,
- "updated": "2026-12-17",
+ "version": 3,
+ "updated": "2026-12-18",
  "note": "Danh sách đài của ứng dụng Radio AM/FM. Tăng 'version' mỗi khi sửa để ứng dụng tự nhận bản mới.",
  "stations": [
   {
@@ -150,6 +150,7 @@
    "band": "FM",
    "group": "Đài Tiếng nói Nhân dân TP.HCM (VOH)",
    "urls": [
+    "https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk05OS45LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.zVLoKcCW3tFLySpEQHcYh11PHIxk2ZE1pj5P-GFIm1I-/htvc/VOH-FM99.9.adm.tms/playlist.m3u8",
     "https://strmx.voh.com.vn/radio/channel3/playlist.m3u8",
     "https://strm.voh.com.vn/radio/channel3/playlist.m3u8"
    ]
