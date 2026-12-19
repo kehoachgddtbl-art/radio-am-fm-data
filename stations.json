@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updated": "2026-12-19",
  "note": "Danh sách đài của ứng dụng Radio AM/FM. Tăng 'version' mỗi khi sửa để ứng dụng tự nhận bản mới.",
  "stations": [
@@ -586,79 +586,98 @@
   {
    "id": "tv-vtvgo-vtv1",
    "name": "VTV1",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
   },
   {
    "id": "tv-vtvgo-vtv2",
    "name": "VTV2",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
   },
   {
    "id": "tv-vtvgo-vtv3",
    "name": "VTV3",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
   },
   {
    "id": "tv-vtvgo-vtv4",
    "name": "VTV4",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
   },
   {
    "id": "tv-vtvgo-vtv5",
    "name": "VTV5",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
   },
   {
    "id": "tv-vtvgo-vtv5-tây-nam-bộ",
    "name": "VTV5 Tây Nam Bộ",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
   },
   {
    "id": "tv-vtvgo-vtv5-tây-nguyên",
    "name": "VTV5 Tây Nguyên",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
   },
   {
    "id": "tv-vtvgo-vtv6",
    "name": "VTV6",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
   },
   {
    "id": "tv-vtvgo-vtv7",
    "name": "VTV7",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
   },
   {
    "id": "tv-vtvgo-vtv8",
    "name": "VTV8",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
   },
   {
    "id": "tv-vtvgo-vtv9",
    "name": "VTV9",
-   "group": "VTV – xem trên ứng dụng VTVgo",
+   "group": "Kênh VTV",
    "urls": [],
    "vtvgo": true
+  }
+ ],
+ "apps": [
+  {
+   "id": "app-mytv",
+   "name": "MyTV (VNPT)",
+   "pkgs": [
+    "vn.mytvnet.mobileb2c",
+    "vn.mytvnet.b2cott"
+   ],
+   "note": "Hàng trăm kênh có bản quyền: VTV, HTV, SCTV, VTVcab, phim, thể thao (theo gói đã mua)"
+  },
+  {
+   "id": "app-vtvgo",
+   "name": "VTVgo",
+   "pkgs": [
+    "vn.vtv.vtvgo"
+   ],
+   "note": "Miễn phí: các kênh VTV và nhiều đài địa phương"
   }
  ]
 }
