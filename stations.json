@@ -1,6 +1,6 @@
 {
- "version": 4,
- "updated": "2026-12-18",
+ "version": 5,
+ "updated": "2026-12-19",
  "note": "Danh sách đài của ứng dụng Radio AM/FM. Tăng 'version' mỗi khi sửa để ứng dụng tự nhận bản mới.",
  "stations": [
   {
@@ -390,6 +390,275 @@
    "urls": [
     "https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3"
    ]
+  }
+ ],
+ "tv": [
+  {
+   "id": "tv-tayninh",
+   "name": "Tây Ninh TV",
+   "group": "Đài phía Nam",
+   "urls": [
+    "https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8"
+   ],
+   "note": "",
+   "ch": 1
+  },
+  {
+   "id": "tv-cantho1",
+   "name": "Cần Thơ 1 (THTPCT)",
+   "group": "Đài phía Nam",
+   "urls": [
+    "https://live.canthotv.vn/live/tv/chunklist.m3u8"
+   ],
+   "note": "",
+   "ch": 2
+  },
+  {
+   "id": "tv-cantho2",
+   "name": "Cần Thơ 2",
+   "group": "Đài phía Nam",
+   "urls": [
+    "https://live.canthotv.vn/cs2/live.stream/playlist.m3u8"
+   ],
+   "note": "",
+   "ch": 3
+  },
+  {
+   "id": "tv-cantho3",
+   "name": "Cần Thơ 3",
+   "group": "Đài phía Nam",
+   "urls": [
+    "https://live.canthotv.vn/cs3/tv/chunklist.m3u8"
+   ],
+   "note": "",
+   "ch": 4
+  },
+  {
+   "id": "tv-dongnai1",
+   "name": "Đồng Nai 1",
+   "group": "Đài phía Nam",
+   "urls": [
+    "http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8"
+   ],
+   "note": "Không phát 24/24",
+   "ch": 5
+  },
+  {
+   "id": "tv-dongthap1",
+   "name": "Đồng Tháp 1",
+   "group": "Đài phía Nam",
+   "urls": [
+    "https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8"
+   ],
+   "note": "",
+   "ch": 6
+  },
+  {
+   "id": "tv-dongthap2",
+   "name": "Đồng Tháp 2",
+   "group": "Đài phía Nam",
+   "urls": [
+    "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8"
+   ],
+   "note": "",
+   "ch": 7
+  },
+  {
+   "id": "tv-camau",
+   "name": "Cà Mau",
+   "group": "Đài phía Nam",
+   "urls": [
+    "https://tv.ctvcamau.vn/live/tv/tv.m3u8"
+   ],
+   "note": "",
+   "ch": 8
+  },
+  {
+   "id": "tv-qpvn",
+   "name": "QPVN – Quốc phòng Việt Nam",
+   "group": "Kênh quốc gia",
+   "urls": [
+    "https://qpvn.vn/live/qpvn/master.m3u8"
+   ],
+   "note": "",
+   "ch": 9
+  },
+  {
+   "id": "tv-danang1",
+   "name": "Đà Nẵng 1",
+   "group": "Đài các tỉnh khác",
+   "urls": [
+    "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8"
+   ],
+   "note": "Không phát 24/24",
+   "ch": 10
+  },
+  {
+   "id": "tv-danang2",
+   "name": "Đà Nẵng 2",
+   "group": "Đài các tỉnh khác",
+   "urls": [
+    "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8"
+   ],
+   "note": "Không phát 24/24",
+   "ch": 11
+  },
+  {
+   "id": "tv-quangngai",
+   "name": "Quảng Ngãi",
+   "group": "Đài các tỉnh khác",
+   "urls": [
+    "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8"
+   ],
+   "note": "",
+   "ch": 12
+  },
+  {
+   "id": "tv-daklak",
+   "name": "Đắk Lắk",
+   "group": "Đài các tỉnh khác",
+   "urls": [
+    "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8"
+   ],
+   "note": "",
+   "ch": 13
+  },
+  {
+   "id": "tv-nghean",
+   "name": "Nghệ An",
+   "group": "Đài các tỉnh khác",
+   "urls": [
+    "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8"
+   ],
+   "note": "",
+   "ch": 14
+  },
+  {
+   "id": "tv-thainguyen",
+   "name": "Thái Nguyên",
+   "group": "Đài các tỉnh khác",
+   "urls": [
+    "https://streaming.thainguyentv.vn/hls/livestream.m3u8"
+   ],
+   "note": "",
+   "ch": 15
+  },
+  {
+   "id": "tv-laocai",
+   "name": "Lào Cai",
+   "group": "Đài các tỉnh khác",
+   "urls": [
+    "https://live.baolaocai.vn/channel2/stream.m3u8"
+   ],
+   "note": "",
+   "ch": 16
+  },
+  {
+   "id": "tv-caobang",
+   "name": "Cao Bằng",
+   "group": "Đài các tỉnh khác",
+   "urls": [
+    "https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8"
+   ],
+   "note": "",
+   "ch": 17
+  },
+  {
+   "id": "tv-langson",
+   "name": "Lạng Sơn",
+   "group": "Đài các tỉnh khác",
+   "urls": [
+    "https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8"
+   ],
+   "note": "",
+   "ch": 18
+  },
+  {
+   "id": "tv-hungyen",
+   "name": "Hưng Yên",
+   "group": "Đài các tỉnh khác",
+   "urls": [
+    "https://ott3.nethubtv.vn/live/hungyentv/playlist.m3u8"
+   ],
+   "note": "",
+   "ch": 19
+  },
+  {
+   "id": "tv-vtvgo-vtv1",
+   "name": "VTV1",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
+  },
+  {
+   "id": "tv-vtvgo-vtv2",
+   "name": "VTV2",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
+  },
+  {
+   "id": "tv-vtvgo-vtv3",
+   "name": "VTV3",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
+  },
+  {
+   "id": "tv-vtvgo-vtv4",
+   "name": "VTV4",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
+  },
+  {
+   "id": "tv-vtvgo-vtv5",
+   "name": "VTV5",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
+  },
+  {
+   "id": "tv-vtvgo-vtv5-tây-nam-bộ",
+   "name": "VTV5 Tây Nam Bộ",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
+  },
+  {
+   "id": "tv-vtvgo-vtv5-tây-nguyên",
+   "name": "VTV5 Tây Nguyên",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
+  },
+  {
+   "id": "tv-vtvgo-vtv6",
+   "name": "VTV6",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
+  },
+  {
+   "id": "tv-vtvgo-vtv7",
+   "name": "VTV7",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
+  },
+  {
+   "id": "tv-vtvgo-vtv8",
+   "name": "VTV8",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
+  },
+  {
+   "id": "tv-vtvgo-vtv9",
+   "name": "VTV9",
+   "group": "VTV – xem trên ứng dụng VTVgo",
+   "urls": [],
+   "vtvgo": true
   }
  ]
 }
